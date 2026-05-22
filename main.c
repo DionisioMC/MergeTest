@@ -2,6 +2,6 @@
 
 int main(void)
 {
-    char *str = "Hello\tWorld!\n";
-    write(1, &str, 13);
+    char *str = "Hello\t42 Porto!\n";
+    write(1, &str, sizeof(str));
 }
