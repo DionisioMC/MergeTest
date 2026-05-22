@@ -2,5 +2,6 @@
 
 int main(void)
 {
-    write(1, "Hello\tWorld!\n", 13);
+    char *str = "Hello\tWorld!\n";
+    write(1, &str, 13);
 }
